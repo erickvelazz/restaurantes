@@ -1,0 +1,182 @@
+[
+    {
+      "nombre": "La Trattoria",
+      "tipo_cocina": "Italiana",
+      "direccion": "Calle Principal 123",
+      "horario": "12:00 - 22:00",
+      "descripcion": "Auténtica cocina italiana con ingredientes frescos.",
+      "imagen": "https://placehold.co/600x400/FF69B4/FFFFFF.png?text=La+Trattoria",
+      "calificacion": 4.7
+    },
+    {
+      "nombre": "El Taquito",
+      "tipo_cocina": "Mexicana",
+      "direccion": "Avenida del Sol 456",
+      "horario": "11:00 - 23:00",
+      "descripcion": "Los mejores tacos de la ciudad.",
+      "imagen": "https://placehold.co/600x400/FFD700/000000.png?text=El+Taquito",
+      "calificacion": 4.5
+    },
+    {
+      "nombre": "Sakura Sushi",
+      "tipo_cocina": "Japonesa",
+      "direccion": "Calle Luna 789",
+      "horario": "12:00 - 21:00",
+      "descripcion": "Sushi fresco y delicioso.",
+      "imagen": "https://placehold.co/600x400/FF00FF/FFFFFF.png?text=Sakura+Sushi",
+      "calificacion": 4.8
+    },
+    {
+      "nombre": "The Burger Joint",
+      "tipo_cocina": "Americana",
+      "direccion": "Calle Estrella 101",
+      "horario": "10:00 - 20:00",
+      "descripcion": "Jugosas hamburguesas y papas fritas.",
+      "imagen": "https://placehold.co/600x400/008000/FFFFFF.png?text=Burger+Joint",
+      "calificacion": 4.6
+    },
+    {
+      "nombre": "Pizza Planet",
+      "tipo_cocina": "Italiana",
+      "direccion": "Calle Marte 202",
+      "horario": "11:30 - 22:30",
+      "descripcion": "Pizza al horno de leña.",
+      "imagen": "https://placehold.co/600x400/8A2BE2/FFFFFF.png?text=Pizza+Planet",
+      "calificacion": 4.4
+    },
+    {
+      "nombre": "Curry House",
+      "tipo_cocina": "India",
+      "direccion": "Calle Júpiter 303",
+      "horario": "12:00 - 21:30",
+      "descripcion": "Exóticos sabores de la India.",
+      "imagen": "https://placehold.co/600x400/FF4500/FFFFFF.png?text=Curry+House",
+      "calificacion": 4.9
+    },
+    {
+      "nombre": "Le Petit Bistro",
+      "tipo_cocina": "Francesa",
+      "direccion": "Calle Venus 404",
+      "horario": "13:00 - 23:00",
+      "descripcion": "Clásica cocina francesa.",
+      "imagen": "https://placehold.co/600x400/0000FF/FFFFFF.png?text=Le+Petit+Bistro",
+      "calificacion": 4.7
+    },
+    {
+      "nombre": "Taco Bell",
+      "tipo_cocina": "Mexicana",
+      "direccion": "Calle Mercurio 505",
+      "horario": "11:00 - 22:00",
+      "descripcion": "Tacos rápidos y sabrosos.",
+      "imagen": "https://placehold.co/600x400/FFFF00/000000.png?text=Taco+Bell",
+      "calificacion": 4.3
+    },
+    {
+      "nombre": "Ramen Ichiban",
+      "tipo_cocina": "Japonesa",
+      "direccion": "Calle Saturno 606",
+      "horario": "12:00 - 20:30",
+      "descripcion": "El mejor ramen de la ciudad.",
+      "imagen": "https://placehold.co/600x400/00FFFF/000000.png?text=Ramen+Ichiban",
+      "calificacion": 4.6
+    },
+    {
+      "nombre": "BBQ Grill",
+      "tipo_cocina": "Americana",
+      "direccion": "Calle Urano 707",
+      "horario": "11:30 - 21:00",
+      "descripcion": "Costillas a la barbacoa.",
+      "imagen": "https://placehold.co/600x400/DC143C/FFFFFF.png?text=BBQ+Grill",
+      "calificacion": 4.5
+    },
+    {
+      "nombre": "Pasta Paradise",
+      "tipo_cocina": "Italiana",
+      "direccion": "Calle Neptuno 808",
+      "horario": "12:00 - 22:00",
+      "descripcion": "Una amplia variedad de pastas.",
+      "imagen": "https://placehold.co/600x400/9400D3/FFFFFF.png?text=Pasta+Paradise",
+      "calificacion": 4.4
+    },
+    {
+      "nombre": "Chilli's",
+      "tipo_cocina": "Mexicana",
+      "direccion": "Calle Plutón 909",
+      "horario": "11:00 - 23:00",
+      "descripcion": "Comida Tex-Mex.",
+      "imagen": "https://placehold.co/600x400/FF8C00/000000.png?text=Chilli's",
+      "calificacion": 4.2
+    },
+    {
+      "nombre": "Sushi Express",
+      "tipo_cocina": "Japonesa",
+      "direccion": "Calle Alfa 1001",
+      "horario": "12:00 - 21:00",
+      "descripcion": "Sushi rápido y asequible.",
+      "imagen": "https://placehold.co/600x400/DA70D6/000000.png?text=Sushi+Express",
+      "calificacion": 4.0
+    },
+    {
+      "nombre": "Steak House",
+      "tipo_cocina": "Americana",
+      "direccion": "Calle Beta 1111",
+      "horario": "17:00 - 23:00",
+      "descripcion": "Los mejores cortes de carne.",
+      "imagen": "https://placehold.co/600x400/A0522D/FFFFFF.png?text=Steak+House",
+      "calificacion": 4.9
+    },
+    {
+      "nombre": "Indian Spice",
+      "tipo_cocina": "India",
+      "direccion": "Calle Gamma 1212",
+      "horario": "12:00 - 22:00",
+      "descripcion": "Auténtica comida india.",
+      "imagen": "https://placehold.co/600x400/FF0000/FFFFFF.png?text=Indian+Spice",
+      "calificacion": 4.7
+    },
+    {
+      "nombre": "Bella Italia",
+      "tipo_cocina": "Italiana",
+      "direccion": "Calle Delta 1313",
+      "horario": "12:00 - 23:00",
+      "descripcion": "Comida italiana clásica.",
+      "imagen": "https://placehold.co/600x400/00008B/FFFFFF.png?text=Bella+Italia",
+      "calificacion": 4.6
+    },
+    {
+      "nombre": "Tacos El Rey",
+      "tipo_cocina": "Mexicana",
+      "direccion": "Calle Epsilon 1414",
+      "horario": "11:00 - 22:00",
+      "descripcion": "Tacos al pastor.",
+      "imagen": "https://placehold.co/600x400/2E8B57/FFFFFF.png?text=Tacos+El+Rey",
+      "calificacion": 4.4
+    },
+    {
+      "nombre": "Sushi Master",
+      "tipo_cocina": "Japonesa",
+      "direccion": "Calle Zeta 1515",
+      "horario": "12:00 - 21:00",
+      "descripcion": "Sushi de alta calidad.",
+      "imagen": "https://placehold.co/600x400/800080/FFFFFF.png?text=Sushi+Master",
+      "calificacion": 4.8
+    },
+    {
+      "nombre": "Burger King",
+      "tipo_cocina": "Americana",
+      "direccion": "Calle Eta 1616",
+      "horario": "10:00 - 22:00",
+      "descripcion": "Hamburguesas a la parrilla.",
+      "imagen": "https://placehold.co/600x400/FFDAB9/000000.png?text=Burger+King",
+      "calificacion": 4.2
+    },
+    {
+      "nombre": "Pizza Hut",
+      "tipo_cocina": "Italiana",
+      "direccion": "Calle Theta 1717",
+      "horario": "11:30 - 23:30",
+      "descripcion": "Pizza con variedad de ingredientes.",
+      "imagen": "https://placehold.co/600x400/FA8072/FFFFFF.png?text=Pizza+Hut",
+      "calificacion": 4.3
+    }
+  ]
